@@ -1,0 +1,97 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/bgc"
+		android:layout_width="match_parent"
+		android:layout_height="500dp"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical"
+		android:layout_gravity="center_horizontal|center_vertical">
+		<ImageView
+			android:id="@+id/imageview2"
+			android:focusable="false"
+			android:layout_width="500dp"
+			android:layout_height="500dp"
+			android:src="@drawable/par_1"
+			android:scaleType="fitCenter"
+			android:translationY="130.0dp"
+			android:layout_gravity="center_horizontal|center_vertical" />
+		<RelativeLayout
+			android:id="@+id/linear1"
+			android:layout_width="match_parent"
+			android:layout_height="260dp"
+			android:layout_marginLeft="80dp"
+			android:layout_marginRight="80dp"
+			android:padding="8dp"
+			android:gravity="center_horizontal|top"
+			android:orientation="horizontal"
+			android:translationY="-250.0dp"
+			android:layout_gravity="center_horizontal|center_vertical">
+			<LinearLayout
+				android:id="@+id/layout"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="8dp"
+				android:gravity="center_horizontal|center_vertical"
+				android:orientation="vertical">
+				<ImageView
+					android:id="@+id/imageview1"
+					android:focusable="false"
+					android:layout_width="50dp"
+					android:layout_height="50dp"
+					android:src="@drawable/img__2"
+					android:scaleType="centerCrop" />
+				<TextView
+					android:id="@+id/textview1"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:text="Congratulations!\nYou got 20 coin from daily reward."
+					android:textSize="18sp"
+					android:textColor="#FFFFFF" />
+				<LinearLayout
+					android:id="@+id/button"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="20dp"
+					android:layout_marginTop="5dp"
+					android:layout_marginRight="20dp"
+					android:layout_marginBottom="2dp"
+					android:padding="8dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:orientation="horizontal"
+					android:layout_gravity="center_horizontal|center_vertical">
+					<TextView
+						android:id="@+id/textview2"
+						android:focusable="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="collect"
+						android:textSize="18sp"
+						android:textColor="#000000" />
+				</LinearLayout>
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/anim"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="center_horizontal|center_vertical"
+				android:orientation="vertical">
+				<ImageView
+					android:id="@+id/imageview3"
+					android:focusable="false"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:src="@drawable/par_3"
+					android:scaleType="fitXY" />
+			</LinearLayout>
+		</RelativeLayout>
+	</LinearLayout>
+</LinearLayout>
